@@ -1,0 +1,45 @@
+{
+ "fs": 48000,
+ "seconds": 3.0,
+ "settings": {
+  "cho": 2,
+  "dlyon": 1,
+  "dlymix": 60,
+  "dlyfb": 60,
+  "revon": 1,
+  "revmix": 50,
+  "revsize": 70,
+  "u_low2": 1,
+  "u_xmod": 30,
+  "u_w2": 3,
+  "u_vmix": 30
+ },
+ "transport": {
+  "playing": false,
+  "bpm": 100
+ },
+ "events": [
+  {
+   "t": 0.05,
+   "on": 57
+  },
+  {
+   "t": 0.3,
+   "off": 57
+  },
+  {
+   "t": 0.6,
+   "on": 64
+  },
+  {
+   "t": 0.9,
+   "off": 64
+  },
+  {
+   "t": 1.5,
+   "set": {
+    "cho": 1
+   }
+  }
+ ]
+}
